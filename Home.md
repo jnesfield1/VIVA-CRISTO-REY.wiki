@@ -1,0 +1,12 @@
+Welcome to the VIVA-CRISTO-REY wiki!
+
+VIVA CRISTO REY!  Decentalized Autonomous Organization (DAO)
+
+Viva Cristo Rey! is a non-profit organized that plans to organize as a e-Residency organization under the program offered by the Republic of Estonia. E-residency of Estonia (also called virtual residency or e-Residency) is a program launched by Estonia on 1 December 2014. The program allows non-Estonians access to Estonian services such as company formation, banking, payment processing, and taxation. The program gives the e-resident a smart card which they can use to sign documents. The program is aimed towards location-independent entrepreneurs such as software developers and writers. 
+
+Viva Cristo Rey! will operate globally to promote the Social Kingship of Jesus Christ using blockchain technology to propagate the Dogma of the Roman Catholic Church as it was propagated prior to the apostate Vatican II and promote the educational advancement along technical lines for Roman Catholic men.  The advancement of Roman Catholic men in the technical fields of Computer Science is of critical importance for the true basis of the moral use of information technology.  In addition this alliance of Roman Catholic men will assist in the training and advancement of the areas of technology within the Computer Science venues they choose.  
+
+
+Training the alliance members to become coders and mining operators using Ethereum.  The alliance members will be taught Roman Catholic Dogma, English, Computer Programming, and Technical Support.   The utilization of video conferencing for educational purposes has advanced significantly as well as free publicly available video venues such as Youtube.    The video lessons will be used to advance the coding capabilities and in conjunction with publicly available repository services allow for cooperative efforts to create applications and services that serve the public and advance the propagation of the faith.
+
+We plan issuing tokens based ERC20  standard and maintain our Private Blockchain payment for the tokens will be in gold and cost $100,000,000 USD per token as estimated from the average price of an ounce of gold at the time of acceptance of the Accredited Investor.  The token will called the Cristo and will be used to create the e-residency entity of !Viva Cristo Rey.   The issuance will be composed of 1,000,000  tokens and payment will be received at a precious metals repository to be determined.  
